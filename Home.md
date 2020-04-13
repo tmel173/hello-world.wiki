@@ -1,4 +1,4 @@
 
 |Owner|Command|Description|
 |-----|-------|-----------|
-|Mbiru|curl -ivs |Test webpage functionality|
+|Mbiru|curl -ivs http://gotora.testing.baosystems.com |Test webpage functionality|
